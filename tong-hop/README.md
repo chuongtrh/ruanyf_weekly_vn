@@ -6,6 +6,7 @@ Bản ghi chú đọc, diễn giải và bình luận từ tuần san công ngh�
 
 | Số | Ngày phát hành | Nội dung |
 | --- | --- | --- |
+| 423 | 11/12/2026 | [Chuyện gì đang xảy ra với mật mã học?](issue-423.md) |
 | 422 | 04/12/2026 | [Nhân viên Anthropic nhìn nhận AI như thế nào?](issue-422.md) |
 | 421 | 27/11/2026 | [Cơn sốt làm giàu nhờ AI](issue-421.md) |
 | 420 | 20/11/2026 | [Năm mất tập trung nhất](issue-420.md) |

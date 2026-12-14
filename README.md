@@ -5,7 +5,7 @@ Kho có hai mục nội dung khác nhau:
 - **[Tổng hợp chi tiết](tong-hop/README.md):** Ghi chú đọc, phân tích, công cụ, liên kết và bài học ứng dụng; mỗi số lưu tại `tong-hop/issue-NNN.md`.
 - **[Bản dịch](dich/README.md):** Bản dịch tiếng Việt; các bản dịch trước đây vẫn được giữ tại `docs/`, không thay đổi liên kết cũ.
 
-**Mới nhất:** [Tổng hợp số 422 – Nhân viên Anthropic nhìn nhận AI như thế nào?](tong-hop/issue-422.md), phát hành 04/12/2026. [Số 421](tong-hop/issue-421.md). [Số 420](tong-hop/issue-420.md). [Số 419](tong-hop/issue-419.md). **Chỉ mục bản tổng hợp:** [xem tại đây](tong-hop/README.md). Các tệp 400–411 còn cần hoàn thiện về chiều sâu; không đồng nhất việc đã có tệp với việc đã biên soạn chi tiết.
+**Mới nhất:** [Tổng hợp số 423 – Chuyện gì đang xảy ra với mật mã học?](tong-hop/issue-423.md), phát hành 11/12/2026. **Kỳ trước:** [Tổng hợp số 422 – Nhân viên Anthropic nhìn nhận AI như thế nào?](tong-hop/issue-422.md), phát hành 04/12/2026. [Số 421](tong-hop/issue-421.md). [Số 420](tong-hop/issue-420.md). [Số 419](tong-hop/issue-419.md). **Chỉ mục bản tổng hợp:** [xem tại đây](tong-hop/README.md). Các tệp 400–411 còn cần hoàn thiện về chiều sâu; không đồng nhất việc đã có tệp với việc đã biên soạn chi tiết.
 
 **Lịch xuất bản bản tổng hợp:** 8:00 thứ Hai hằng tuần, giờ Việt Nam, khi có số mới hoặc kỳ còn thiếu; không tạo commit trùng. Tệp Markdown dùng để lưu trữ, còn bản hiển thị trong ChatGPT được trình bày để dễ đọc.
 
