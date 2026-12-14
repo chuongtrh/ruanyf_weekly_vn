@@ -7,6 +7,7 @@ Bản ghi chú đọc, diễn giải và bình luận từ tuần san công ngh�
 | Số | Ngày phát hành | Nội dung |
 | --- | --- | --- |
 | 422 | 04/12/2026 | [Nhân viên Anthropic nhìn nhận AI như thế nào?](issue-422.md) |
+| 421 | 27/11/2026 | [Cơn sốt làm giàu nhờ AI](issue-421.md) |
 | 420 | 20/11/2026 | [Năm mất tập trung nhất](issue-420.md) |
 | 419 | 13/11/2026 | [Phòng máy xuất hiện, cao ốc văn phòng lùi bước](issue-419.md) |
 | 418 | 06/11/2026 | [Nếu công nghệ dừng lại ở đầu thế kỷ XXI](issue-418.md) |
