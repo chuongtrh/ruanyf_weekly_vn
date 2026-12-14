@@ -1,7 +1,13 @@
 # Bản dịch tiếng Việt
 
-Thư mục này dành cho **bản dịch** các số tuần san của 阮一峰, tách riêng khỏi phần diễn giải trong `tong-hop/`.
+Đây là thư mục dành cho các bản dịch tiếng Việt của tuần san 阮一峰. Bản dịch mới lưu tại `dich/issue-NNN.md`; các bản dịch cũ trong [`../docs/`](../docs/) và liên kết cũ được giữ nguyên.
 
-**Kho bản dịch hiện có:** Các tệp dịch đã xuất bản trước đây đang ở [`../docs/`](../docs/) và vẫn được giữ nguyên để không làm hỏng liên kết cũ. Khi chuẩn hóa kho lưu trữ, có thể chuyển dần sang thư mục này bằng commit riêng, đồng thời giữ đường dẫn tương thích.
+Bản dịch cần trung thành với nguồn, giữ cấu trúc, liên kết, hình ảnh và chú thích, ghi rõ tác giả, số kỳ, ngày phát hành, nguồn và điều kiện bản quyền. Chỉ xuất bản khi có quyền dịch và tái xuất bản. Không đưa bình luận AI vào bản dịch.
 
-Các bản dịch phải ghi rõ số kỳ, tên gốc, ngày phát hành, liên kết nguồn và ghi chú bản quyền. Không tự động tạo bản dịch toàn văn trong lịch tổng hợp hàng tuần.
+Bản tổng hợp mới chỉ hiển thị trong ChatGPT. [Kho tổng hợp cũ](../tong-hop/README.md) được giữ nguyên.
+
+## Chỉ mục bản dịch
+
+- [Các bản dịch cũ (đến số 416)](../README.md#chỉ-mục-bản-dịch-hiện-có-đường-dẫn-cũ)
+
+Chưa có bản dịch mới trong thư mục này.
